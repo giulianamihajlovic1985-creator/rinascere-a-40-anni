@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rinascere a 40 anni · Guida gratuita</title>
+<meta name="description" content="Scarica gratis la guida “Rinascere a 40 anni”: salute, bellezza, relazioni, casa e realizzazione. Il percorso per rivoluzionare la tua vita.">
+<meta property="og:title" content="Rinascere a 40 anni · La guida gratuita per la donna over 40">
+<meta property="og:description" content="Salute, bellezza, relazioni, casa e realizzazione: il percorso per rivoluzionare la tua vita.">
+<meta property="og:image" content="copertina.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --malva:#8E5B66; --malva-dark:#5E3A43; --rosa-antico:#C9979C; --cipria:#F1DCD9;
+    --rosa-chiaro:#F9EEEC; --avorio:#FDF9F7; --oro:#B8925F; --testo:#3B2A2E; --muted:#7a6266;
+    --shadow:0 30px 60px -30px rgba(94,58,67,.45);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',sans-serif;font-weight:300;color:var(--testo);background:var(--avorio);line-height:1.75;font-size:17px}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;color:var(--malva-dark);font-weight:500;line-height:1.08}
+  em{font-style:italic}
+  a{color:var(--malva)}
+  strong{font-weight:500}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  .kicker{font-family:'Jost';font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--oro)}
+  .rule{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--oro);margin:18px 0}
+  .rule::before,.rule::after{content:"";height:1px;width:60px;background:var(--oro);opacity:.6}
+
+  /* nav */
+  nav{position:absolute;top:0;left:0;right:0;z-index:5;padding:26px 0}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--malva-dark);letter-spacing:.04em}
+  .logo em{color:var(--malva)}
+  .nav-cta{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--malva-dark);text-decoration:none;border-bottom:1px solid var(--oro);padding-bottom:3px}
+
+  /* hero */
+  .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;
+        background:linear-gradient(180deg,var(--rosa-chiaro) 0%,var(--avorio) 100%);overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-10%;top:-20%;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--cipria) 0,transparent 65%);z-index:0}
+  .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+  .hero h1{font-size:clamp(50px,7vw,96px);font-weight:400;margin:18px 0 10px;letter-spacing:-.01em}
+  .hero h1 em{color:var(--malva)}
+  .hero .tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(21px,2.2vw,27px);color:var(--malva);line-height:1.35;max-width:540px;margin-bottom:22px}
+  .hero p.lead{max-width:500px;color:var(--muted);margin-bottom:34px}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;cursor:pointer;text-decoration:none;
+       background:var(--malva-dark);color:var(--avorio);font:400 13px 'Jost',sans-serif;letter-spacing:.24em;text-transform:uppercase;
+       padding:20px 38px;border-radius:2px;transition:background .25s, transform .25s;position:relative}
+  .btn::after{content:"";position:absolute;inset:5px;border:1px solid rgba(184,146,95,.55);pointer-events:none}
+  .btn:hover{background:var(--malva);transform:translateY(-2px)}
+  .btn:disabled{opacity:.6;cursor:wait;transform:none}
+  .btn.light{background:var(--avorio);color:var(--malva-dark)}
+  .btn.light:hover{background:#fff}
+  .free{display:block;margin-top:14px;font-size:13px;color:var(--muted);letter-spacing:.04em}
+
+  /* hero photo */
+  .photo-wrap{position:relative;justify-self:center;width:min(440px,88vw)}
+  .photo{aspect-ratio:4/5.4;border-radius:240px 240px 4px 4px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:var(--cipria)}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+  .photo-wrap::before{content:"";position:absolute;inset:-16px -16px 16px 16px;border:1px solid var(--oro);border-radius:256px 256px 4px 4px;opacity:.7}
+  .mini-cover{position:absolute;left:-58px;bottom:38px;width:150px;box-shadow:0 24px 40px -18px rgba(59,42,46,.55);border-radius:3px;transform:rotate(-5deg);background:#fff}
+  .mini-cover img{width:100%;display:block;border-radius:3px}
+  .butterfly{position:absolute;right:-10px;top:60px;font-size:30px;color:var(--oro);opacity:.9}
+
+  /* sections */
+  section{padding:110px 0}
+  .center{text-align:center}
+  h2{font-size:clamp(38px,4.6vw,58px);margin:14px 0 8px}
+  h2 em{color:var(--malva)}
+  .sub{color:var(--muted);max-width:640px;margin:0 auto}
+
+  /* manifesto */
+  .manifesto{background:var(--avorio);padding:90px 0}
+  .manifesto blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(26px,3.2vw,40px);line-height:1.35;color:var(--malva-dark);max-width:860px;margin:0 auto;text-align:center}
+
+  /* inside */
+  .inside{background:var(--rosa-chiaro)}
+  .inside-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center;margin-top:50px}
+  .cover-big{justify-self:center;width:min(360px,80vw);box-shadow:var(--shadow);border-radius:3px;transform:rotate(-2deg)}
+  .cover-big img{width:100%;display:block;border-radius:3px}
+  .chapters{list-style:none;counter-reset:c}
+  .chapters li{counter-increment:c;display:grid;grid-template-columns:56px 1fr;gap:10px;padding:18px 0;border-bottom:1px solid rgba(201,151,156,.45)}
+  .chapters li:last-child{border-bottom:0}
+  .chapters li::before{content:counter(c,decimal-leading-zero);font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--rosa-antico);line-height:1}
+  .chapters b{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:23px;color:var(--malva-dark);line-height:1.2;margin-bottom:2px}
+  .chapters span{color:var(--muted);font-size:15.5px}
+  .facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:28px;color:var(--malva-dark);font-size:14px;letter-spacing:.06em}
+  .facts div::before{content:"✦ ";color:var(--oro)}
+
+  /* for who */
+  .forwho{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:50px;border-top:1px solid var(--cipria)}
+  .forwho p{padding:30px 34px;border-bottom:1px solid var(--cipria);text-align:left;font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.4;color:var(--malva-dark)}
+  .forwho p:nth-child(odd){border-right:1px solid var(--cipria)}
+  .forwho p::before{content:"❦";color:var(--rosa-antico);margin-right:12px}
+
+  /* form */
+  .optin{background:linear-gradient(160deg,#F6E4E1 0%,#E4C0BD 100%);position:relative}
+  .form-card{max-width:640px;margin:46px auto 0;background:var(--avorio);padding:52px 48px;box-shadow:var(--shadow);position:relative}
+  .form-card::before{content:"";position:absolute;inset:12px;border:1px solid rgba(184,146,95,.55);pointer-events:none}
+  .form-card::after{content:"";position:absolute;inset:16px;border:1px solid rgba(184,146,95,.25);pointer-events:none}
+  .form-inner{position:relative;z-index:1}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .field{margin-bottom:18px;text-align:left}
+  label.lbl{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--malva);margin-bottom:6px;font-weight:400}
+  input[type=text],input[type=email],input[type=tel]{width:100%;padding:13px 2px;border:0;border-bottom:1px solid var(--rosa-antico);background:transparent;font:300 17px 'Jost',sans-serif;color:var(--testo);border-radius:0;transition:border-color .2s}
+  input:focus{outline:none;border-bottom-color:var(--malva-dark)}
+  .check{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted);margin:14px 0;text-align:left;line-height:1.55}
+  .check input{margin-top:3px;width:17px;height:17px;accent-color:var(--malva);flex:0 0 17px}
+  .form-card .btn{width:100%;margin-top:18px}
+  .safe{font-size:12.5px;color:var(--muted);margin-top:16px}
+  .err{background:#fbecec;color:#8a3040;border-left:2px solid var(--malva);padding:12px 14px;font-size:14px;margin-bottom:18px;display:none;text-align:left}
+  .hp{position:absolute;left:-9999px}
+  .thanks{display:none}
+  .thanks .bf{font-size:34px;color:var(--oro)}
+  .thanks h3{font-size:42px;margin:6px 0 12px}
+  .thanks p{color:var(--muted);margin-bottom:28px}
+
+  /* about */
+  .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+  .portrait{aspect-ratio:4/5;border-radius:4px;background:linear-gradient(160deg,var(--cipria),var(--rosa-antico));box-shadow:var(--shadow);overflow:hidden;display:grid;place-items:center;color:var(--avorio);font:italic 400 44px 'Cormorant Garamond',serif}
+  .portrait img{width:100%;height:100%;object-fit:cover}
+  .signature{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:34px;color:var(--malva);margin-top:16px}
+  .about p{margin-bottom:14px}
+
+  /* faq */
+  .faq{max-width:780px;margin:44px auto 0;text-align:left}
+  details{border-bottom:1px solid var(--cipria);padding:22px 4px}
+  summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--malva-dark);list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--oro);font-family:'Jost';font-weight:300}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:10px}
+
+  .final{background:var(--malva-dark);color:var(--cipria)}
+  .final h2{color:var(--avorio)}
+  .final h2 em{color:var(--rosa-antico)}
+  .final .sub{color:#e6cccb;margin-bottom:36px}
+  footer{background:#4a2d35;color:#d9bcbc;text-align:center;font-size:13px;padding:28px 16px;letter-spacing:.04em}
+  footer a{color:var(--avorio)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease, transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:900px){
+    body{font-size:16px}
+    .hero{min-height:auto;padding:100px 0 70px}
+    .hero-grid,.about,.inside-grid{grid-template-columns:1fr;gap:56px}
+    .hero-grid .photo-wrap{order:-1;width:min(340px,78vw)}
+    .mini-cover{width:110px;left:-26px;bottom:24px}
+    .forwho{grid-template-columns:1fr}
+    .forwho p:nth-child(odd){border-right:0}
+    .row{grid-template-columns:1fr;gap:0}
+    .form-card{padding:44px 26px}
+    section{padding:76px 0}
+    .portrait{max-width:340px;margin:0 auto;width:100%}
+    .hero-text{text-align:center}
+    nav{padding:18px 0}
+    .logo{font-size:20px;white-space:nowrap}
+    .nav-cta{font-size:10px;letter-spacing:.16em;white-space:nowrap}
+    .hero .tagline,.hero p.lead{margin-left:auto;margin-right:auto}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><div class="logo">Rinascere <em>a 40 anni</em></div><a class="nav-cta" href="#scarica">Guida gratuita</a></div></nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="kicker">La guida per la donna over 40</span>
+      <h1>Rinascere <em>a 40 anni</em></h1>
+      <p class="tagline">Salute, bellezza, relazioni, casa e realizzazione: il percorso per rivoluzionare la tua vita.</p>
+      <p class="lead">Hai passato anni a prenderti cura di tutti. Adesso è il momento di <strong>scegliere te stessa</strong>, fare spazio e fiorire. Scarica gratis la guida e inizia oggi la tua rinascita.</p>
+      <a href="#scarica" class="btn">Ricevi la guida gratuita</a>
+      <span class="free">PDF da scaricare subito · 10 capitoli con esercizi e checklist</span>
+    </div>
+    <div class="photo-wrap">
+      <div class="photo"><img src="https://images.unsplash.com/photo-1727292538632-06ea52869997?w=900&q=80&auto=format&fit=crop" alt="Donna elegante e sorridente che ha scelto di rinascere"></div>
+      <div class="mini-cover"><img src="copertina.png" alt="Copertina della guida Rinascere a 40 anni"></div>
+    </div>
+  </div>
+</header>
+
+<section class="manifesto">
+  <div class="wrap reveal">
+    <div class="rule">✦</div>
+    <blockquote>I 40 anni non sono la fine di qualcosa.<br>Sono il momento in cui smetti di sopravvivere e inizi a <span style="color:var(--malva)">fiorire</span>.</blockquote>
+    <div class="rule">✦</div>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Cosa troverai dentro</span>
+      <h2>Un percorso completo, <em>passo dopo passo</em></h2>
+      <p class="sub">Consigli concreti, esercizi e checklist per ogni area della tua vita. Da leggere con calma, una pagina alla volta.</p>
+    </div>
+    <div class="inside-grid">
+      <div class="cover-big reveal"><img src="copertina.png" alt="Copertina della guida Rinascere a 40 anni"></div>
+      <div class="reveal">
+        <ol class="chapters">
+          <li><div><b>Salute dopo i 40</b><span>Perimenopausa, alimentazione, allenamento di forza, sonno e i controlli da non rimandare.</span></div></li>
+          <li><div><b>Estetica</b><span>Una routine viso semplice, capelli, trucco luminoso e il tuo guardaroba capsula.</span></div></li>
+          <li><div><b>Famiglia e coppia</b><span>Confini sani, carico mentale, comunicare e riaccendere la relazione (anche da single).</span></div></li>
+          <li><div><b>Amicizie</b><span>Chi tenere, chi lasciare andare e come trovarne di nuove.</span></div></li>
+          <li><div><b>Una casa accogliente e minimal</b><span>Il piano di decluttering di 30 giorni, stanza per stanza.</span></div></li>
+          <li><div><b>La tua aspirazione</b><span>Scopri il tuo Ikigai e fissa obiettivi chiari e raggiungibili.</span></div></li>
+          <li><div><b>Talenti che diventano lavoro</b><span>Monetizzare passioni e talenti, con un piano completo di 90 giorni.</span></div></li>
+        </ol>
+        <div class="facts"><div>10 capitoli</div><div>Esercizi e checklist</div><div>Piano di 90 giorni</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <div class="reveal">
+      <span class="kicker">È per te se…</span>
+      <h2>Ti riconosci <em>in queste parole?</em></h2>
+    </div>
+    <div class="forwho reveal">
+      <p>Ti sei presa cura di tutti per anni e ora senti che è arrivato il tuo momento.</p>
+      <p>Ti guardi allo specchio e vorresti tornare a riconoscerti e piacerti.</p>
+      <p>Senti il bisogno di cambiare, ma non sai da dove cominciare.</p>
+      <p>Hai talenti e sogni rimasti nel cassetto che meritano spazio.</p>
+    </div>
+  </div>
+</section>
+
+<section class="optin" id="scarica">
+  <div class="wrap center">
+    <span class="kicker" style="color:var(--malva-dark)">Il tuo regalo</span>
+    <h2>Scarica <em>gratis</em> la tua guida</h2>
+    <p class="sub" style="color:var(--malva-dark)">Lascia i tuoi dati: il download si sblocca subito dopo l'invio.</p>
+
+    <div class="form-card">
+      <div class="form-inner">
+        <form id="optin-form" novalidate>
+          <div class="err" id="err" role="alert"></div>
+          <div class="row">
+            <div class="field"><label class="lbl" for="nome">Nome *</label><input type="text" id="nome" name="nome" autocomplete="given-name" required maxlength="100"></div>
+            <div class="field"><label class="lbl" for="cognome">Cognome *</label><input type="text" id="cognome" name="cognome" autocomplete="family-name" required maxlength="100"></div>
+          </div>
+          <div class="field"><label class="lbl" for="email">Email *</label><input type="email" id="email" name="email" autocomplete="email" required maxlength="200"></div>
+          <div class="field"><label class="lbl" for="telefono">Telefono *</label><input type="tel" id="telefono" name="telefono" autocomplete="tel" required maxlength="30" placeholder="+39 …"></div>
+          <input type="text" class="hp" name="sito" id="sito" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <label class="check"><input type="checkbox" id="privacy" required>
+            <span>Ho letto e accetto l'<a href="privacy.html" target="_blank">informativa sulla privacy</a> e acconsento al trattamento dei miei dati per ricevere la guida. *</span></label>
+          <label class="check"><input type="checkbox" id="marketing">
+            <span>Desidero ricevere consigli, novità e offerte via email o telefono (facoltativo).</span></label>
+
+          <button type="submit" class="btn" id="submit-btn">Scarica la guida gratuita</button>
+          <p class="safe">I tuoi dati sono al sicuro e non verranno mai ceduti a terzi.</p>
+        </form>
+
+        <div class="thanks" id="thanks">
+          <div class="bf">✦</div>
+          <h3>Grazie, <em id="thanks-name"></em></h3>
+          <p>La tua guida <strong>“Rinascere a 40 anni”</strong> è pronta. Scaricala e salvala sul telefono o sul computer: il tuo nuovo inizio parte da qui.</p>
+          <a class="btn" id="download-btn" href="guida.pdf" download="Rinascere a 40 anni - Guida.pdf">Scarica il PDF</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <div class="portrait reveal" id="portrait">Giulia</div>
+    <div class="reveal">
+      <span class="kicker">Chi sono</span>
+      <h2>Ciao, <em>sono Giulia</em></h2>
+      <p>Accompagno le donne nella loro crescita personale, aiutandole a ritrovare se stesse e a costruire una nuova versione della propria vita.</p>
+      <p>So cosa vuol dire sentirsi ferme, stanche, messe da parte. Ed è proprio da lì che può cominciare la rinascita. Ho scritto questa guida per darti un punto di partenza semplice, concreto e pieno di calore.</p>
+      <p>Leggila con calma, una pagina alla volta. Il tuo momento è adesso.</p>
+      <div class="signature">con amore, Giulia</div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--rosa-chiaro)">
+  <div class="wrap center">
+    <span class="kicker">Domande frequenti</span>
+    <h2>Hai qualche <em>dubbio?</em></h2>
+    <div class="faq">
+      <details><summary>La guida è davvero gratuita?</summary><p>Sì, al 100%. Ti chiediamo solo nome, cognome, telefono ed email per inviarti la guida e restare in contatto.</p></details>
+      <details><summary>In che formato la ricevo?</summary><p>È un PDF in formato A4 che puoi leggere su telefono, tablet o computer, oppure stampare per scriverci sopra gli esercizi.</p></details>
+      <details><summary>E se ho pochissimo tempo?</summary><p>È pensata proprio per donne impegnate: ogni capitolo si legge in pochi minuti e contiene azioni semplici da mettere in pratica subito.</p></details>
+      <details><summary>Posso cancellarmi quando voglio?</summary><p>Certo. Puoi chiedere in qualsiasi momento la cancellazione dei tuoi dati, come spiegato nell'informativa privacy.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap center">
+    <span class="kicker">Il primo passo</span>
+    <h2>Scegli te stessa. <em>Inizia oggi.</em></h2>
+    <p class="sub">Scarica ora la guida gratuita e regalati il primo passo verso la donna che vuoi diventare.</p>
+    <a href="#scarica" class="btn light">Voglio la mia guida</a>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Giulia · Crescita personale · <a href="privacy.html">Privacy policy</a> · Foto: Unsplash
+</footer>
+
+<script>
+  // ====== IMPOSTAZIONI ======
+  const SUPABASE_URL = "https://fkdotbgfvhqxehqckbwt.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_-GDAvi5d8bztEJlIi1FPbQ_COLD22OY"; // chiave pubblica: può solo AGGIUNGERE contatti, non leggerli
+  const PDF_URL = "guida.pdf";
+  // ==========================
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Foto di Giulia: se nella cartella c'è "giulia.jpg" viene mostrata
+  (function(){ const el=document.getElementById('portrait'), i=new Image(); i.onload=()=>{el.textContent='';el.appendChild(i)}; i.alt='Giulia'; i.src='giulia.jpg'; })();
+
+  // Animazione dolce in entrata
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  const form = document.getElementById('optin-form');
+  const err = document.getElementById('err');
+  const btn = document.getElementById('submit-btn');
+  function showErr(msg){ err.textContent = msg; err.style.display='block'; err.scrollIntoView({behavior:'smooth',block:'center'}); }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    err.style.display = 'none';
+    const v = id => document.getElementById(id).value.trim();
+    const nome=v('nome'), cognome=v('cognome'), email=v('email'), telefono=v('telefono');
+    if (v('sito')) return; // anti-spam
+    if (!nome || !cognome) return showErr('Inserisci nome e cognome.');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return showErr("Controlla l'indirizzo email.");
+    const digits = telefono.replace(/[^\d]/g,'');
+    if (digits.length < 6 || !/^[+\d\s().-]+$/.test(telefono)) return showErr('Inserisci un numero di telefono valido.');
+    if (!document.getElementById('privacy').checked) return showErr("Per ricevere la guida devi accettare l'informativa privacy.");
+
+    btn.disabled = true; btn.textContent = 'Invio in corso…';
+    try {
+      const res = await fetch(SUPABASE_URL + '/rest/v1/leads_guida', {
+        method:'POST',
+        headers:{ 'apikey':SUPABASE_KEY, 'Content-Type':'application/json', 'Prefer':'return=minimal' },
+        body: JSON.stringify({ nome, cognome, email, telefono, privacy_ok:true,
+          marketing_ok: document.getElementById('marketing').checked })
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.style.display = 'none';
+      document.getElementById('thanks-name').textContent = nome;
+      document.getElementById('thanks').style.display = 'block';
+      document.getElementById('download-btn').href = PDF_URL;
+    } catch (e2) {
+      showErr('Ops, qualcosa è andato storto. Riprova tra un attimo.');
+    } finally {
+      btn.disabled = false; btn.textContent = 'Scarica la guida gratuita';
+    }
+  });
+</script>
+</body>
+</html>
